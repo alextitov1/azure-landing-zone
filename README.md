@@ -19,3 +19,16 @@ Everything is written in Terraform. State lives in HCP Terraform, and its VCS in
 - [Entra ID tenants (tier 1)](./entraid/README.md)
 
 - [Scripts: destroy the paid resources while the lab is idle](./scripts/README.md)
+
+
+## Azure 
+
+### Best practices
+
+
+- [Cloud Adoption Framework (CAF)](https://learn.microsoft.com/azure/cloud-adoption-framework/overview) guides organization-wide Azure adoption, including strategy, planning, governance, security, and management.
+- [Azure landing zones](https://learn.microsoft.com/azure/cloud-adoption-framework/ready/landing-zone/) provide a foundation for governing, securing, and scaling Azure workloads. They are part of CAF.
+- [Well-Architected Framework (WAF)](https://learn.microsoft.com/azure/well-architected/pillars) helps assess individual workloads across reliability, security, cost optimization, operational excellence, and performance efficiency.
+- [Microsoft Cloud Security Benchmark](https://learn.microsoft.com/security/benchmark/azure/introduction) provides security controls and guidance, including mappings to industry frameworks such as CIS and NIST.
+- [Azure Advisor](https://learn.microsoft.com/azure/advisor/) gives recommendations based on deployed resources and usage.
+

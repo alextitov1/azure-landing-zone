@@ -24,7 +24,6 @@ different subscription are marked by the name of their resource group.
 - Comment why, not what. No comments that restate the code or the README.
 - Docs: match the existing READMEs, document behaviour rather than code, and link instead of repeating another README.
 - Suggest best practices, even where the existing code doesn't follow them; the goal is to learn and improve.
-- Don't change code outside the task without asking.
 
 - Don't change anything until I explicitly ask: no file edits, branches, commits or pushes. Answer questions and propose changes first, then wait. A question like "can I ...?" or "is it possible ...?" is not a request to make the change. Read-only commands are fine.
 
