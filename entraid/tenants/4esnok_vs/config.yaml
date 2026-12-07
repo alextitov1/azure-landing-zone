@@ -37,6 +37,10 @@ entra_id:
       description: "Users: sign in to the jumpbox (ESLZ/workloads/jumpbox) as administrator with Entra ID"
       members: [sysadmin]
 
+    - display_name: sg-az-ls260-admin-t2
+      description: "Users: sign in to the ls260 Linux VMs as administrator with Entra ID"
+      members: [sysadmin]
+
     - display_name: sg-az-otlp-publisher-t2
       description: "Monitoring Metrics Publisher on rg-mgmt-dev-nzn-01: senders of OTLP telemetry (ESLZ/management)"
       members: [sysadmin]
@@ -109,6 +113,19 @@ entra_id:
       federated_credentials:
         - name: "hcp-4esnok_vs_azure_jumpbox_r2-apply"
           subject: "organization:4esnok:project:4esnok_vs_r2:workspace:4esnok_vs_azure_jumpbox_r2:run_phase:apply"
+
+    # Workspace 4esnok_vs_azure_ls260_r2 (tier 2, ESLZ/workloads/ls260)
+    - display_name: "sp-hcp-4esnok-su-ls260-t2-plan-r0"
+      description: "HCP Terraform plan runs of 4esnok/4esnok_vs_r2/4esnok_vs_azure_ls260_r2"
+      federated_credentials:
+        - name: "hcp-4esnok_vs_azure_ls260_r2-plan"
+          subject: "organization:4esnok:project:4esnok_vs_r2:workspace:4esnok_vs_azure_ls260_r2:run_phase:plan"
+
+    - display_name: "sp-hcp-4esnok-su-ls260-t2-apply-r0"
+      description: "HCP Terraform apply runs of 4esnok/4esnok_vs_r2/4esnok_vs_azure_ls260_r2"
+      federated_credentials:
+        - name: "hcp-4esnok_vs_azure_ls260_r2-apply"
+          subject: "organization:4esnok:project:4esnok_vs_r2:workspace:4esnok_vs_azure_ls260_r2:run_phase:apply"
 
     # Example: an application with a client secret stored in 1Password and a direct EntraID role,
     # used as a group member by display name.
