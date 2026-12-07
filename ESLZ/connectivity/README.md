@@ -6,8 +6,8 @@ workspace `4esnok_vs_azure_networking_r1`.
 - Resource group `rg-connectivity-dev-nzn-01`, created by [subscription vending](../governance/README.md#subscriptions).
 - Address space `10.200.0.0/16`, allocated by Azure Virtual Network Manager IPAM: pool `ipam-hub-dev-nzn-01` (`10.200.0.0/22`) and pool `ipam-spokes-dev-nzn-01` (`10.200.16.0/20`).
 - Hub `vnet-hub-dev-nzn-01` with `GatewaySubnet` (empty, reserved), `snet-shared` (shared services: the
-  [jumpbox](../workloads/jumpbox/README.md) workload joins it) and `snet-privatelink` (private endpoints of platform
-  services).
+  [jumpbox](../workloads/jumpbox/README.md) and [ls260](../workloads/ls260/README.md) workloads join it) and
+  `snet-privatelink` (private endpoints of platform services).
 - One VNet per spoke (`vnet-<spoke>-dev-nzn-01`), peered with the hub.
 - An NSG on every subnet (`nsg-<vnet>-<subnet>-dev-nzn-01`), except `GatewaySubnet`, which Azure doesn't allow one on.
 - Reservations: ranges a spoke uses outside its VNet, such as the service CIDR of the cortex AKS cluster. They are

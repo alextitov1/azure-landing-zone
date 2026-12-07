@@ -1,0 +1,17 @@
+# Azure workload landing zone ls260 (ESLZ/workloads/ls260)
+subscription_id: 44b9d159-d353-477f-b94f-5ce0f3bd33f1
+location: newzealandnorth
+
+resource_providers:
+  Microsoft.Compute: []
+
+resource_groups:
+  rg-ls260-dev-nzn-01:
+    tags: { env: dev, workload: ls260 }
+    role_assignments:
+      - role: Reader
+        service_principal: sp-hcp-4esnok-su-ls260-t2-plan-r0
+      - role: Contributor
+        service_principal: sp-hcp-4esnok-su-ls260-t2-apply-r0
+      - role: Virtual Machine Administrator Login
+        group: sg-az-ls260-admin-t2

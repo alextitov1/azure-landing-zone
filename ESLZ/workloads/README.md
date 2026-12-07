@@ -9,6 +9,7 @@ the network or other workloads.
 |---|---|---|
 | `cortex/` | `4esnok_vs_azure_cortex_r2` | `rg-cortex-dev-nzn-01` |
 | `jumpbox/` | `4esnok_vs_azure_jumpbox_r2` | `rg-jumpbox-dev-nzn-01` |
+| `ls260/` | `4esnok_vs_azure_ls260_r2` | `rg-ls260-dev-nzn-01` |
 
 ## Layout
 
