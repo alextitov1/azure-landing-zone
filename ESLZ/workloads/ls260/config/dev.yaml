@@ -1,0 +1,45 @@
+# Workload ls260, environment dev. The subnet comes from the connectivity workspace outputs.
+subscription_id: 44b9d159-d353-477f-b94f-5ce0f3bd33f1
+location: newzealandnorth
+
+# Names: <type>-<workload>-<environment>-<region_code>-<instance> (ESLZ/README.md)
+workload: ls260
+environment: dev
+region_code: nzn
+
+tags:
+  env: dev
+  workload: ls260
+  cost: paid
+
+# Created by ESLZ/governance (subscriptions/landingzone-ls260.yaml)
+resource_group: rg-ls260-dev-nzn-01
+
+# Hub shared subnet in ESLZ/connectivity (config/network.yaml)
+subnet: hub/snet-shared
+
+image:
+  publisher: Canonical
+  offer: ubuntu-24_04-lts
+  sku: server
+  version: latest
+
+# Entra ID SSH sign-in uses AADSSHLoginForLinux. The local admin credential is generated in Terraform state and is
+# not exposed as a workload output; password authentication is disabled on both VMs.
+servers:
+  control-plane:
+    computer_name: control-plane
+    instance: 1
+    vm_size: Standard_B2as_v2
+    zone: null
+    os_disk:
+      storage_account_type: StandardSSD_LRS
+      size_gb: 64
+  workernode:
+    computer_name: workernode
+    instance: 2
+    vm_size: Standard_B2as_v2
+    zone: null
+    os_disk:
+      storage_account_type: StandardSSD_LRS
+      size_gb: 64
