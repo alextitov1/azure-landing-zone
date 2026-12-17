@@ -7,22 +7,22 @@
         <mxCell id="identity-bg" parent="1" style="rounded=0;fillColor=light-dark(#65d1e6, #151f26);strokeColor=none;" value="" vertex="1">
           <mxGeometry height="250" width="330" x="40" y="130" as="geometry" />
         </mxCell>
-        <mxCell id="hierarchy-bg" parent="1" style="rounded=0;fillColor=#e8f3fb;strokeColor=none;" value="" vertex="1">
+        <mxCell id="hierarchy-bg" parent="1" style="rounded=0;fillColor=light-dark(#e8f3fb, #192d3b);strokeColor=none;" value="" vertex="1">
           <mxGeometry height="250" width="760" x="400" y="130" as="geometry" />
         </mxCell>
-        <mxCell id="delivery-bg" parent="1" style="rounded=0;fillColor=#A8CEC5;strokeColor=none;" value="" vertex="1">
+        <mxCell id="delivery-bg" parent="1" style="rounded=0;fillColor=light-dark(#A8CEC5, #1d3935);strokeColor=none;" value="" vertex="1">
           <mxGeometry height="250" width="370" x="1190" y="130" as="geometry" />
         </mxCell>
-        <mxCell id="subscription" parent="1" style="rounded=0;fillColor=#ffffff;strokeColor=#4185bf;strokeWidth=2;" value="" vertex="1">
+        <mxCell id="subscription" parent="1" style="rounded=0;fillColor=light-dark(#ffffff, #0d1117);strokeColor=#4185bf;strokeWidth=2;" value="" vertex="1">
           <mxGeometry height="510" width="1520" x="40" y="440" as="geometry" />
         </mxCell>
-        <mxCell id="management-bg" parent="1" style="rounded=0;fillColor=#e8f3fb;strokeColor=none;" value="" vertex="1">
+        <mxCell id="management-bg" parent="1" style="rounded=0;fillColor=light-dark(#e8f3fb, #192d3b);strokeColor=none;" value="" vertex="1">
           <mxGeometry height="385" width="330" x="60" y="540" as="geometry" />
         </mxCell>
-        <mxCell id="connectivity-bg" parent="1" style="rounded=0;fillColor=#e8f3fb;strokeColor=none;" value="" vertex="1">
+        <mxCell id="connectivity-bg" parent="1" style="rounded=0;fillColor=light-dark(#e8f3fb, #192d3b);strokeColor=none;" value="" vertex="1">
           <mxGeometry height="385" width="595" x="410" y="540" as="geometry" />
         </mxCell>
-        <mxCell id="workloads-bg" parent="1" style="rounded=0;fillColor=#e8f3fb;strokeColor=none;" value="" vertex="1">
+        <mxCell id="workloads-bg" parent="1" style="rounded=0;fillColor=light-dark(#e8f3fb, #192d3b);strokeColor=none;" value="" vertex="1">
           <mxGeometry height="385" width="515" x="1025" y="540" as="geometry" />
         </mxCell>
         <mxCell id="tenant-root-edge" edge="1" parent="1" source="tenant" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#4f6b82;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="root">
@@ -37,107 +37,107 @@
         <mxCell id="sandbox-edge" edge="1" parent="1" source="root" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#4f6b82;strokeWidth=1.5;exitX=0.85;exitY=1;entryX=0.5;entryY=0;" target="sandbox">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="spoke1-peering" edge="1" parent="1" source="hub" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#198ab3;strokeWidth=2;fontSize=12;fontColor=#325973;labelBackgroundColor=#e8f3fb;exitX=1;exitY=0.3;entryX=0;entryY=0.5;" target="spoke1" value="VNet peering">
+        <mxCell id="spoke1-peering" edge="1" parent="1" source="hub" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#198ab3;strokeWidth=2;fontSize=12;fontColor=light-dark(#325973, #bad7e9);labelBackgroundColor=light-dark(#e8f3fb, #192d3b);exitX=1;exitY=0.3;entryX=0;entryY=0.5;" target="spoke1" value="VNet peering">
           <mxGeometry relative="1" x="-0.0041" y="-14" as="geometry">
             <mxPoint x="14" y="-14" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="workload-peering" edge="1" parent="1" source="hub" style="rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#198ab3;strokeWidth=2;fontSize=12;fontColor=#325973;labelBackgroundColor=#e8f3fb;exitX=0.995;exitY=0.787;entryX=0;entryY=0.5;edgeStyle=orthogonalEdgeStyle;exitDx=0;exitDy=0;exitPerimeter=0;" target="workload-vnet" value="VNet peering">
+        <mxCell id="workload-peering" edge="1" parent="1" source="hub" style="rounded=0;html=1;endArrow=none;startArrow=none;strokeColor=#198ab3;strokeWidth=2;fontSize=12;fontColor=light-dark(#325973, #bad7e9);labelBackgroundColor=light-dark(#e8f3fb, #192d3b);exitX=0.995;exitY=0.787;entryX=0;entryY=0.5;edgeStyle=orthogonalEdgeStyle;exitDx=0;exitDy=0;exitPerimeter=0;" target="workload-vnet" value="VNet peering">
           <mxGeometry relative="1" x="0.0476" y="22" as="geometry">
             <mxPoint x="-10" y="2" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="title" parent="1" style="text;html=1;fontSize=25;fontStyle=1;align=left;fontColor=#172b4d;" value="Azure landing zone&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=25;fontStyle=1;align=left;fontColor=light-dark(#172b4d, #dce8f8);" value="Azure landing zone&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="1000" x="40" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="identity-heading" parent="1" style="text;html=1;fontSize=17;fontStyle=1;align=left;fontColor=#172b4d;" value="Identity and access" vertex="1">
+        <mxCell id="identity-heading" parent="1" style="text;html=1;fontSize=17;fontStyle=1;align=left;fontColor=light-dark(#172b4d, #dce8f8);" value="Identity and access" vertex="1">
           <mxGeometry height="30" width="300" x="55" y="145" as="geometry" />
         </mxCell>
-        <mxCell id="identity-workspace" parent="1" style="text;html=1;fontSize=12;align=left;fontColor=#52657a;" value="HCP: 4esnok_vs_entraid_directory_r1" vertex="1">
+        <mxCell id="identity-workspace" parent="1" style="text;html=1;fontSize=12;align=left;fontColor=light-dark(#52657a, #b7c8da);" value="HCP: 4esnok_vs_entraid_directory_r1" vertex="1">
           <mxGeometry height="20" width="300" x="55" y="175" as="geometry" />
         </mxCell>
-        <mxCell id="identity" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#72a6d2;fontSize=14;fontColor=#172b4d;" value="&lt;b&gt;Microsoft Entra ID&lt;/b&gt;&lt;br&gt;&lt;br&gt;Users and security groups&lt;br&gt;Federated workload identities&lt;br&gt;EntraID RBAC" vertex="1">
+        <mxCell id="identity" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#ffffff, #202c37);strokeColor=#72a6d2;fontSize=14;fontColor=light-dark(#172b4d, #dce8f8);" value="&lt;b&gt;Microsoft Entra ID&lt;/b&gt;&lt;br&gt;&lt;br&gt;Users and security groups&lt;br&gt;Federated workload identities&lt;br&gt;EntraID RBAC" vertex="1">
           <mxGeometry height="140" width="290" x="60" y="205" as="geometry" />
         </mxCell>
-        <mxCell id="hierarchy-heading" parent="1" style="text;html=1;fontSize=17;fontStyle=1;align=left;fontColor=#172b4d;" value="Management group and subscription organization" vertex="1">
+        <mxCell id="hierarchy-heading" parent="1" style="text;html=1;fontSize=17;fontStyle=1;align=left;fontColor=light-dark(#172b4d, #dce8f8);" value="Management group and subscription organization" vertex="1">
           <mxGeometry height="30" width="680" x="415" y="145" as="geometry" />
         </mxCell>
-        <mxCell id="governance-workspace" parent="1" style="text;html=1;fontSize=12;align=left;fontColor=#52657a;" value="HCP: 4esnok_vs_azure_governance_r1" vertex="1">
+        <mxCell id="governance-workspace" parent="1" style="text;html=1;fontSize=12;align=left;fontColor=light-dark(#52657a, #b7c8da);" value="HCP: 4esnok_vs_azure_governance_r1" vertex="1">
           <mxGeometry height="20" width="360" x="415" y="175" as="geometry" />
         </mxCell>
-        <mxCell id="tenant" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#72a6d2;fontSize=14;fontColor=#172b4d;" value="Tenant root group" vertex="1">
+        <mxCell id="tenant" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#ffffff, #202c37);strokeColor=#72a6d2;fontSize=14;fontColor=light-dark(#172b4d, #dce8f8);" value="Tenant root group" vertex="1">
           <mxGeometry height="35" width="230" x="665" y="200" as="geometry" />
         </mxCell>
-        <mxCell id="root" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#72a6d2;fontSize=14;fontColor=#172b4d;" value="&lt;b&gt;mg-4esnok&lt;/b&gt; · Policy and RBAC" vertex="1">
+        <mxCell id="root" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#ffffff, #202c37);strokeColor=#72a6d2;fontSize=14;fontColor=light-dark(#172b4d, #dce8f8);" value="&lt;b&gt;mg-4esnok&lt;/b&gt; · Policy and RBAC" vertex="1">
           <mxGeometry height="40" width="260" x="650" y="255" as="geometry" />
         </mxCell>
-        <mxCell id="platform" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#72a6d2;fontSize=14;fontColor=#172b4d;" value="mg-platform" vertex="1">
+        <mxCell id="platform" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#ffffff, #202c37);strokeColor=#72a6d2;fontSize=14;fontColor=light-dark(#172b4d, #dce8f8);" value="mg-platform" vertex="1">
           <mxGeometry height="40" width="190" x="430" y="320" as="geometry" />
         </mxCell>
-        <mxCell id="landingzones" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0078d4;strokeWidth=2;fontSize=14;fontStyle=1;fontColor=#172b4d;" value="mg-landingzones" vertex="1">
+        <mxCell id="landingzones" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#ffffff, #202c37);strokeColor=#0078d4;strokeWidth=2;fontSize=14;fontStyle=1;fontColor=light-dark(#172b4d, #dce8f8);" value="mg-landingzones" vertex="1">
           <mxGeometry height="40" width="200" x="680" y="320" as="geometry" />
         </mxCell>
-        <mxCell id="sandbox" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#72a6d2;fontSize=14;fontColor=#172b4d;" value="mg-sandbox" vertex="1">
+        <mxCell id="sandbox" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#ffffff, #202c37);strokeColor=#72a6d2;fontSize=14;fontColor=light-dark(#172b4d, #dce8f8);" value="mg-sandbox" vertex="1">
           <mxGeometry height="40" width="190" x="940" y="320" as="geometry" />
         </mxCell>
-        <mxCell id="delivery-heading" parent="1" style="text;html=1;fontSize=17;fontStyle=1;align=left;fontColor=#172b4d;" value="Platform delivery" vertex="1">
+        <mxCell id="delivery-heading" parent="1" style="text;html=1;fontSize=17;fontStyle=1;align=left;fontColor=light-dark(#172b4d, #dce8f8);" value="Platform delivery" vertex="1">
           <mxGeometry height="30" width="325" x="1205" y="145" as="geometry" />
         </mxCell>
-        <mxCell id="delivery-workspace" parent="1" style="text;html=1;fontSize=12;align=left;fontColor=#52657a;" value="HCP: hcp_tf_workspaces_r1" vertex="1">
+        <mxCell id="delivery-workspace" parent="1" style="text;html=1;fontSize=12;align=left;fontColor=light-dark(#52657a, #b7c8da);" value="HCP: hcp_tf_workspaces_r1" vertex="1">
           <mxGeometry height="20" width="325" x="1205" y="175" as="geometry" />
         </mxCell>
-        <mxCell id="delivery" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#72a6d2;fontSize=14;fontColor=#172b4d;" value="&lt;b&gt;HCP Terraform&lt;/b&gt;&lt;br&gt;&lt;br&gt;Workspace management&lt;br&gt;OIDC authentication to Azure" vertex="1">
+        <mxCell id="delivery" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#ffffff, #202c37);strokeColor=#72a6d2;fontSize=14;fontColor=light-dark(#172b4d, #dce8f8);" value="&lt;b&gt;HCP Terraform&lt;/b&gt;&lt;br&gt;&lt;br&gt;Workspace management&lt;br&gt;OIDC authentication to Azure" vertex="1">
           <mxGeometry height="140" width="330" x="1210" y="205" as="geometry" />
         </mxCell>
-        <mxCell id="sub-title" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;fontColor=#172b4d;" value="Azure subscription" vertex="1">
+        <mxCell id="sub-title" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;fontColor=light-dark(#172b4d, #dce8f8);" value="Azure subscription" vertex="1">
           <mxGeometry height="30" width="580" x="60" y="455" as="geometry" />
         </mxCell>
-        <mxCell id="sub-note" parent="1" style="text;html=1;fontSize=12;align=left;fontColor=#52657a;" value="HCP: 4esnok_vs_azure_governance_r1 (subscription vending)" vertex="1">
+        <mxCell id="sub-note" parent="1" style="text;html=1;fontSize=12;align=left;fontColor=light-dark(#52657a, #b7c8da);" value="HCP: 4esnok_vs_azure_governance_r1 (subscription vending)" vertex="1">
           <mxGeometry height="35" width="1300" x="60" y="485" as="geometry" />
         </mxCell>
-        <mxCell id="mgmt-heading" parent="1" style="text;html=1;fontSize=18;fontStyle=1;align=left;fontColor=#172b4d;" value="Management" vertex="1">
+        <mxCell id="mgmt-heading" parent="1" style="text;html=1;fontSize=18;fontStyle=1;align=left;fontColor=light-dark(#172b4d, #dce8f8);" value="Management" vertex="1">
           <mxGeometry height="30" width="290" x="75" y="555" as="geometry" />
         </mxCell>
-        <mxCell id="mgmt-rg" parent="1" style="text;html=1;fontSize=12;align=left;fontColor=#52657a;" value="rg-mgmt-dev-nzn-01&lt;br&gt;HCP: 4esnok_vs_azure_mgmt_r1" vertex="1">
+        <mxCell id="mgmt-rg" parent="1" style="text;html=1;fontSize=12;align=left;fontColor=light-dark(#52657a, #b7c8da);" value="rg-mgmt-dev-nzn-01&lt;br&gt;HCP: 4esnok_vs_azure_mgmt_r1" vertex="1">
           <mxGeometry height="35" width="290" x="75" y="583" as="geometry" />
         </mxCell>
-        <mxCell id="monitor" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#72a6d2;fontSize=14;fontColor=#172b4d;" value="&lt;b&gt;Azure Monitor&lt;/b&gt;&lt;br&gt;&lt;br&gt;Log Analytics workspace&lt;br&gt;Managed Prometheus workspace&lt;br&gt;OTLP + Application Insights" vertex="1">
+        <mxCell id="monitor" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#ffffff, #202c37);strokeColor=#72a6d2;fontSize=14;fontColor=light-dark(#172b4d, #dce8f8);" value="&lt;b&gt;Azure Monitor&lt;/b&gt;&lt;br&gt;&lt;br&gt;Log Analytics workspace&lt;br&gt;Managed Prometheus workspace&lt;br&gt;OTLP + Application Insights" vertex="1">
           <mxGeometry height="130" width="290" x="80" y="630" as="geometry" />
         </mxCell>
-        <mxCell id="ampls" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#72a6d2;fontSize=14;fontColor=#172b4d;" value="&lt;b&gt;Monitor Private Link scope&lt;/b&gt;&lt;br&gt;Endpoint in hub private-link subnet" vertex="1">
+        <mxCell id="ampls" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#ffffff, #202c37);strokeColor=#72a6d2;fontSize=14;fontColor=light-dark(#172b4d, #dce8f8);" value="&lt;b&gt;Monitor Private Link scope&lt;/b&gt;&lt;br&gt;Endpoint in hub private-link subnet" vertex="1">
           <mxGeometry height="70" width="290" x="80" y="780" as="geometry" />
         </mxCell>
-        <mxCell id="mgmt-note" parent="1" style="text;whiteSpace=wrap;html=1;fontSize=12;align=left;fontColor=#52657a;" value="Grafana and other resources" vertex="1">
+        <mxCell id="mgmt-note" parent="1" style="text;whiteSpace=wrap;html=1;fontSize=12;align=left;fontColor=light-dark(#52657a, #b7c8da);" value="Grafana and other resources" vertex="1">
           <mxGeometry height="35" width="285" x="80" y="865" as="geometry" />
         </mxCell>
-        <mxCell id="connectivity-heading" parent="1" style="text;html=1;fontSize=18;fontStyle=1;align=left;fontColor=#172b4d;" value="Connectivity · network view" vertex="1">
+        <mxCell id="connectivity-heading" parent="1" style="text;html=1;fontSize=18;fontStyle=1;align=left;fontColor=light-dark(#172b4d, #dce8f8);" value="Connectivity · network view" vertex="1">
           <mxGeometry height="30" width="500" x="425" y="555" as="geometry" />
         </mxCell>
-        <mxCell id="connectivity-rg" parent="1" style="text;html=1;fontSize=12;align=left;fontColor=#52657a;" value="rg-connectivity-dev-nzn-01&lt;br&gt;HCP: 4esnok_vs_azure_networking_r1" vertex="1">
+        <mxCell id="connectivity-rg" parent="1" style="text;html=1;fontSize=12;align=left;fontColor=light-dark(#52657a, #b7c8da);" value="rg-connectivity-dev-nzn-01&lt;br&gt;HCP: 4esnok_vs_azure_networking_r1" vertex="1">
           <mxGeometry height="35" width="440" x="425" y="583" as="geometry" />
         </mxCell>
-        <mxCell id="hub" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0078d4;strokeWidth=1.5;fontSize=14;fontColor=#172b4d;" value="&lt;b&gt;Hub VNet&lt;/b&gt;&lt;br&gt;&lt;br&gt;Shared subnet&lt;br&gt;Private Link subnet&lt;br&gt;Gateway subnet reserved" vertex="1">
+        <mxCell id="hub" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#ffffff, #202c37);strokeColor=#0078d4;strokeWidth=1.5;fontSize=14;fontColor=light-dark(#172b4d, #dce8f8);" value="&lt;b&gt;Hub VNet&lt;/b&gt;&lt;br&gt;&lt;br&gt;Shared subnet&lt;br&gt;Private Link subnet&lt;br&gt;Gateway subnet reserved" vertex="1">
           <mxGeometry height="165" width="220" x="430" y="645" as="geometry" />
         </mxCell>
-        <mxCell id="spoke1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0078d4;strokeWidth=1.5;fontSize=14;fontColor=#172b4d;" value="&lt;b&gt;Spoke VNet 1&lt;/b&gt;&lt;br&gt;&lt;br&gt;Workload subnets" vertex="1">
+        <mxCell id="spoke1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#ffffff, #202c37);strokeColor=#0078d4;strokeWidth=1.5;fontSize=14;fontColor=light-dark(#172b4d, #dce8f8);" value="&lt;b&gt;Spoke VNet 1&lt;/b&gt;&lt;br&gt;&lt;br&gt;Workload subnets" vertex="1">
           <mxGeometry height="70" width="210" x="770" y="660" as="geometry" />
         </mxCell>
-        <mxCell id="workload-vnet" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0078d4;strokeWidth=1.5;fontSize=14;fontColor=#172b4d;" value="&lt;b&gt;Spoke VNet 2&lt;/b&gt;&lt;br&gt;&lt;br&gt;Workload subnet" vertex="1">
+        <mxCell id="workload-vnet" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#ffffff, #202c37);strokeColor=#0078d4;strokeWidth=1.5;fontSize=14;fontColor=light-dark(#172b4d, #dce8f8);" value="&lt;b&gt;Spoke VNet 2&lt;/b&gt;&lt;br&gt;&lt;br&gt;Workload subnet" vertex="1">
           <mxGeometry height="70" width="210" x="770" y="740" as="geometry" />
         </mxCell>
-        <mxCell id="dns" parent="1" style="text;whiteSpace=wrap;html=1;fontSize=12;align=left;fontColor=#52657a;" value="IPAM · private DNS linked to all VNets · public DNS zone" vertex="1">
+        <mxCell id="dns" parent="1" style="text;whiteSpace=wrap;html=1;fontSize=12;align=left;fontColor=light-dark(#52657a, #b7c8da);" value="IPAM · private DNS linked to all VNets · public DNS zone" vertex="1">
           <mxGeometry height="40" width="325" x="430" y="865" as="geometry" />
         </mxCell>
-        <mxCell id="workloads-heading" parent="1" style="text;html=1;fontSize=18;fontStyle=1;align=left;fontColor=#172b4d;" value="Workload landing zones" vertex="1">
+        <mxCell id="workloads-heading" parent="1" style="text;html=1;fontSize=18;fontStyle=1;align=left;fontColor=light-dark(#172b4d, #dce8f8);" value="Workload landing zones" vertex="1">
           <mxGeometry height="30" width="465" x="1040" y="555" as="geometry" />
         </mxCell>
-        <mxCell id="workloads-note" parent="1" style="text;html=1;fontSize=12;align=left;fontColor=#52657a;" value="separate resource groups" vertex="1">
+        <mxCell id="workloads-note" parent="1" style="text;html=1;fontSize=12;align=left;fontColor=light-dark(#52657a, #b7c8da);" value="separate resource groups" vertex="1">
           <mxGeometry height="20" width="465" x="1040" y="585" as="geometry" />
         </mxCell>
-        <mxCell id="app1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#72a6d2;fontSize=14;fontColor=#172b4d;" value="&lt;b&gt;App 1&lt;/b&gt;&lt;br&gt;workload resource group&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#52657a&quot;&gt;HCP: &amp;lt;app-1-workspace&amp;gt;&lt;/span&gt;" vertex="1">
+        <mxCell id="app1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#ffffff, #202c37);strokeColor=#72a6d2;fontSize=14;fontColor=light-dark(#172b4d, #dce8f8);" value="&lt;b&gt;App 1&lt;/b&gt;&lt;br&gt;workload resource group&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#52657a&quot;&gt;HCP: &amp;lt;app-1-workspace&amp;gt;&lt;/span&gt;" vertex="1">
           <mxGeometry height="90" width="475" x="1045" y="635" as="geometry" />
         </mxCell>
-        <mxCell id="app2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#72a6d2;fontSize=14;fontColor=#172b4d;" value="&lt;b&gt;App 2&lt;/b&gt;&lt;br&gt;workload resource group&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#52657a&quot;&gt;HCP: &amp;lt;app-2-workspace&amp;gt;&amp;nbsp;&lt;/span&gt;" vertex="1">
+        <mxCell id="app2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#ffffff, #202c37);strokeColor=#72a6d2;fontSize=14;fontColor=light-dark(#172b4d, #dce8f8);" value="&lt;b&gt;App 2&lt;/b&gt;&lt;br&gt;workload resource group&lt;br&gt;&lt;span style=&quot;font-size:12px;color:#52657a&quot;&gt;HCP: &amp;lt;app-2-workspace&amp;gt;&amp;nbsp;&lt;/span&gt;" vertex="1">
           <mxGeometry height="90" width="475" x="1045" y="765" as="geometry" />
         </mxCell>
         <mxCell id="h9AuFOqVwIIc6PjG_2yr-1" edge="1" parent="1" source="workload-vnet" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;" target="workload-vnet">

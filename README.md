@@ -25,7 +25,7 @@ Everything is written in Terraform. State lives in HCP Terraform, and its VCS in
 
 ### Architecture
 
-- ![Azure landing zone diagram](./docs/pics/azure-landing-zone.png)
+- ![Azure landing zone diagram](./docs/pics/azure-landing-zone.drawio.svg)
 
 ### Best practices
 
